@@ -10,8 +10,8 @@
 <img width="45%" align="right" alt="GitHub Image" src="https://res.cloudinary.com/dwnurvsv4/image/upload/v1701197506/astrocat_ekrcmq.png" />
 <ul>
   <li> 💬 Ask me about Full Stack Web Development | JavaScript |Cross-Platform App Development | GUI Based Applications | System Design   </li>
-  <li>💼 Resume: Check out my Resume at  : <a href="https://drive.google.com/file/d/1l1GlLyDDg8kXNyX_yfgbmoKeNXFsR4VE/view?usp=drive_link">Resume</a>  </li>
-   <li>💼 Portfolio: Check out my Portfolio at  : <a href="https://bento.me/prasun-das">Portfolio</a>  </li>
+  <li>💼 Resume: Check out my Resume at  : <a href="https://prasun.pephub.tech/Prasun_Das_Resume.pdf">Resume</a>  </li>
+   <li>💼 Portfolio: Check out my Portfolio at  : <a href="https://prasun.pephub.tech/">Portfolio</a>  </li>
   <li>💼 Hobby : Check out my Website at  : <a href="https://www.pephub.tech">PepHub</a>  </li>
   <li>👯 I’m looking to collaborate Full Stack Web and AI development Projects </li>
 </ul>
